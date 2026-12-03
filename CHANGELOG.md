@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.6 (2026-12-03)
+
+- Author and license holder: Aamir Sohail. No changes to the styles.
+
 ## 1.1.5 (2026-10-31)
 
 - Fields with an attached button (date picker, color picker, popup LOV, show password): the field and its button are one well, with the same height, color and edge, and a thin divider before the icon.
